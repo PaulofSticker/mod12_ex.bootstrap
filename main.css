@@ -1,0 +1,70 @@
+body {
+            background-color: #1a1a1a; 
+            color: #f0f0f0; 
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            font-family: 'Cinzel', serif; 
+            background-image: url('https://images.unsplash.com/photo-1517694712202-14dd9538aa97?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D'); /* Optional background image */
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+        .form-container {
+            background-color: rgba(0, 0, 0, 0.85); 
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 8px 30px rgba(0, 0, 0, 0.7);
+            max-width: 550px;
+            width: 100%;
+            border: 1px solid #ff8c00; 
+        }
+        .form-container h2 {
+            color: #ff8c00; 
+            margin-bottom: 25px;
+            font-weight: 700;
+            text-align: center;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+        .form-container .form-label {
+            font-weight: 600;
+            color: #f0f0f0; 
+        }
+        .form-control {
+            background-color: #333333; 
+            color: #f0f0f0;
+            border: 1px solid #555555;
+        }
+        .form-control:focus {
+            background-color: #444444;
+            color: #f0f0f0;
+            border-color: #ff8c00;
+            box-shadow: 0 0 0 0.25rem rgba(255, 140, 0, 0.25);
+        }
+        .form-container .btn-primary {
+            background-color: #ff8c00; 
+            border-color: #ff8c00;
+            font-weight: 600;
+            padding: 12px 25px;
+            transition: background-color 0.3s ease, border-color 0.3s ease;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        .form-container .btn-primary:hover {
+            background-color: #e07b00; 
+            border-color: #e07b00;
+        }
+        .call-to-action {
+            text-align: center;
+            margin-bottom: 30px;
+            color: #cccccc; 
+            font-size: 1.2em;
+            line-height: 1.6;
+            font-style: italic;
+        }
+        .call-to-action strong {
+            color: #ff8c00; 
+        }
